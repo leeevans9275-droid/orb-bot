@@ -1,9 +1,12 @@
 [
+ "CL=F|2026-11-30|entry",
  "EURUSD=X|2026-11-30|entry",
  "EURUSD=X|2026-11-30|exit",
  "GBPUSD=X|2026-11-30|entry",
  "GBPUSD=X|2026-11-30|exit",
+ "NVDA|2026-11-30|entry",
  "QQQ|2026-11-30|entry",
+ "QQQ|2026-11-30|exit",
  "QQQ|2026-11-30|skip",
  "USDJPY=X|2026-11-30|entry",
  "USDJPY=X|2026-11-30|exit"

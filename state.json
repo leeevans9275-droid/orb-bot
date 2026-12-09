@@ -25,6 +25,7 @@
  "EURUSD=X|2026-12-08|exit",
  "EURUSD=X|2026-12-08|skip",
  "EURUSD=X|2026-12-09|entry",
+ "EURUSD=X|2026-12-09|exit",
  "GBPUSD=X|2026-12-02|entry",
  "GBPUSD=X|2026-12-02|exit",
  "GBPUSD=X|2026-12-03|entry",

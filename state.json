@@ -26,6 +26,8 @@
  "EURUSD=X|2026-12-09|exit",
  "EURUSD=X|2026-12-10|entry",
  "EURUSD=X|2026-12-10|exit",
+ "EURUSD=X|2026-12-11|entry",
+ "EURUSD=X|2026-12-11|skip",
  "GBPUSD=X|2026-12-04|entry",
  "GBPUSD=X|2026-12-04|exit",
  "GBPUSD=X|2026-12-07|entry",
@@ -103,5 +105,8 @@
  "USDJPY=X|2026-12-09|exit",
  "USDJPY=X|2026-12-09|skip",
  "USDJPY=X|2026-12-10|entry",
- "USDJPY=X|2026-12-10|exit"
+ "USDJPY=X|2026-12-10|exit",
+ "USDJPY=X|2026-12-11|entry",
+ "USDJPY=X|2026-12-11|exit",
+ "USDJPY=X|2026-12-11|skip"
 ]

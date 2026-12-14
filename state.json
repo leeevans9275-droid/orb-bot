@@ -106,5 +106,6 @@
  "USDJPY=X|2026-12-11|exit",
  "USDJPY=X|2026-12-11|skip",
  "USDJPY=X|2026-12-14|entry",
+ "USDJPY=X|2026-12-14|exit",
  "USDJPY=X|2026-12-14|skip"
 ]

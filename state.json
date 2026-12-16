@@ -44,6 +44,7 @@
  "GBPUSD=X|2026-12-15|exit",
  "GBPUSD=X|2026-12-15|skip",
  "GBPUSD=X|2026-12-16|entry",
+ "GBPUSD=X|2026-12-16|exit",
  "GC=F|2026-12-09|entry",
  "GC=F|2026-12-09|exit",
  "GC=F|2026-12-10|entry",

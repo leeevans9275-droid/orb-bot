@@ -10,6 +10,8 @@
  "AAPL|2026-12-17|exit",
  "AAPL|2026-12-18|entry",
  "AAPL|2026-12-18|exit",
+ "AAPL|2026-12-21|entry",
+ "AAPL|2026-12-21|skip",
  "CL=F|2026-12-15|entry",
  "CL=F|2026-12-15|exit",
  "CL=F|2026-12-15|skip",

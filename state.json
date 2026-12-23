@@ -87,6 +87,8 @@
  "SPY|2026-12-17|exit",
  "SPY|2026-12-22|entry",
  "SPY|2026-12-22|exit",
+ "SPY|2026-12-23|entry",
+ "SPY|2026-12-23|skip",
  "USDJPY=X|2026-12-16|entry",
  "USDJPY=X|2026-12-16|exit",
  "USDJPY=X|2026-12-17|entry",

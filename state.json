@@ -13,6 +13,7 @@
  "CL=F|2026-12-24|exit",
  "CL=F|2026-12-28|entry",
  "CL=F|2026-12-28|exit",
+ "CL=F|2026-12-29|entry",
  "EURUSD=X|2026-12-22|entry",
  "EURUSD=X|2026-12-22|exit",
  "EURUSD=X|2026-12-23|entry",
@@ -21,6 +22,9 @@
  "EURUSD=X|2026-12-24|exit",
  "EURUSD=X|2026-12-28|entry",
  "EURUSD=X|2026-12-28|exit",
+ "EURUSD=X|2026-12-29|entry",
+ "EURUSD=X|2026-12-29|exit",
+ "EURUSD=X|2026-12-29|skip",
  "GBPUSD=X|2026-12-22|entry",
  "GBPUSD=X|2026-12-22|exit",
  "GBPUSD=X|2026-12-23|entry",
@@ -29,6 +33,8 @@
  "GBPUSD=X|2026-12-24|exit",
  "GBPUSD=X|2026-12-28|entry",
  "GBPUSD=X|2026-12-28|exit",
+ "GBPUSD=X|2026-12-29|entry",
+ "GBPUSD=X|2026-12-29|skip",
  "GC=F|2026-12-22|entry",
  "GC=F|2026-12-22|exit",
  "GC=F|2026-12-23|entry",
@@ -65,5 +71,7 @@
  "USDJPY=X|2026-12-22|entry",
  "USDJPY=X|2026-12-22|exit",
  "USDJPY=X|2026-12-28|entry",
- "USDJPY=X|2026-12-28|exit"
+ "USDJPY=X|2026-12-28|exit",
+ "USDJPY=X|2026-12-29|entry",
+ "USDJPY=X|2026-12-29|skip"
 ]
